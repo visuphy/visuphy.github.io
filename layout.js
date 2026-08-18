@@ -52,14 +52,16 @@ function includeHTML(elementId, filePath, callback) {
 
 
 // Main execution block that runs after the initial page is loaded
+const sharedMarkupVersion = '20260819-2';
+
 document.addEventListener('DOMContentLoaded', () => {
     // Load the header, and THEN initialize the mobile menu using the callback
-    includeHTML('header-placeholder', '/header.html', () => {
+    includeHTML('header-placeholder', `/header.html?v=${sharedMarkupVersion}`, () => {
         initializeMobileMenu();
     });
 
     // Load the footer and update the copyright year.
-    includeHTML('footer-placeholder', '/footer.html', () => {
+    includeHTML('footer-placeholder', `/footer.html?v=${sharedMarkupVersion}`, () => {
         // Dynamically update copyright year to "2025–currentYear"
         const currentYear = new Date().getFullYear();
         const el = document.getElementById('copyright-year');

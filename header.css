@@ -1,10 +1,7 @@
 #header-placeholder { height: 76px; }
 .site-header {
-    position: fixed;
+    position: relative;
     z-index: 100;
-    top: 0;
-    left: 0;
-    right: 0;
     height: 76px;
     border-bottom: 1px solid rgba(255,255,255,.12);
     background: rgba(7,28,39,.86);
