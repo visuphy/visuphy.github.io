@@ -51,36 +51,14 @@ function includeHTML(elementId, filePath, callback) {
 }
 
 
-/**
- * Hides holiday elements if outside Dec 22 - Jan 2 date range.
- */
-function checkHolidayVisibility() {
-    const today = new Date();
-    const month = today.getMonth(); // 0-11
-    const day = today.getDate();
-    const isHolidayPeriod = (month === 11 && day >= 22) || (month === 0 && day <= 2);
-
-    if (!isHolidayPeriod) {
-        const holidayElements = [
-            'header-snowflake',
-            'footer-holiday'
-        ];
-        holidayElements.forEach(id => {
-            const el = document.getElementById(id);
-            if (el) el.style.display = 'none';
-        });
-    }
-}
-
 // Main execution block that runs after the initial page is loaded
 document.addEventListener('DOMContentLoaded', () => {
     // Load the header, and THEN initialize the mobile menu using the callback
     includeHTML('header-placeholder', '/header.html', () => {
         initializeMobileMenu();
-        checkHolidayVisibility();
     });
 
-    // Load the footer, update copyright year, and check holiday visibility
+    // Load the footer and update the copyright year.
     includeHTML('footer-placeholder', '/footer.html', () => {
         // Dynamically update copyright year to "2025–currentYear"
         const currentYear = new Date().getFullYear();
@@ -88,7 +66,6 @@ document.addEventListener('DOMContentLoaded', () => {
         if (el && currentYear > 2025) {
             el.textContent = '2025\u2013' + currentYear;
         }
-        checkHolidayVisibility();
     });
 
     // Re-initialize share button functionality for the index page
@@ -102,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const url = card.querySelector('.card-link').href;
 
                 if (navigator.share) {
-                    navigator.share({ title, text: `Check out this physics simulation: ${title}`, url });
+                    navigator.share({ title, text: `Explore this VisuPhy optics simulation: ${title}`, url });
                 } else {
                     navigator.clipboard.writeText(url).then(() => alert('Link copied to clipboard!'));
                 }

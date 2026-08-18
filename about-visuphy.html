@@ -1,104 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VisuPhy - About the Project</title>
+    <meta name="description" content="VisuPhy is an open-source collection of interactive browser simulations for optics, lasers, and photonics.">
+    <meta name="theme-color" content="#f3f4ee">
+    <title>About VisuPhy | Open Optics Simulations</title>
     <link rel="icon" type="image/png" href="favicon.png">
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
-    <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" />
-
-    <!-- Shared Styles -->
-    <link rel="stylesheet" href="header.css">
-    <link rel="stylesheet" href="footer.css">
-    <!-- Page-Specific Styles -->
-    <link rel="stylesheet" href="about-visuphy.css">
-
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="header.css?v=20260818">
+    <link rel="stylesheet" href="footer.css?v=20260818">
+    <link rel="stylesheet" href="about-visuphy.css?v=20260819">
 </head>
-
 <body>
-
-    <!-- Dynamic Header Include -->
     <div id="header-placeholder"></div>
 
-    <main class="about-project-container">
-        <h1>About VisuPhy</h1>
+    <main class="about-container">
+        <header class="about-heading">
+            <p>About the project</p>
+            <h1>About VisuPhy</h1>
+            <p class="about-summary">VisuPhy is an open-source collection of interactive, browser-based simulations focused on optics, lasers, and photonics.</p>
+        </header>
 
-        <section class="about-section overview">
-            <h2><i class="fas fa-rocket icon-left"></i>Our Genesis</h2>
-            <p>
-                VisuPhy is an ambitious <a href="https://github.com/visuphy/" target="_blank">open-source initiative</a>
-                born from the <a href="https://www.youtube.com/channel/UCyI-ZwieDaHM0x-Z5c3C07g" target="_blank">VisuPhy
-                    (formerly Physicify)</a> YouTube channel. We noticed a gap between static textbook diagrams and the
-                dynamic beauty of physics in action. Our goal is to bridge that gap by creating engaging, interactive
-                physics simulations that run directly in your web browser – no installations required!
-            </p>
+        <section class="about-section" aria-labelledby="what-title">
+            <span class="section-number">01</span>
+            <div>
+                <h2 id="what-title">What is VisuPhy?</h2>
+                <p>Many optical concepts are difficult to understand from equations and static diagrams alone. VisuPhy provides interactive tools that let you change parameters and immediately see how an optical system responds.</p>
+                <p>The current simulation library covers topics such as Gaussian beams, polarization, diffraction, ultrafast pulses, fiber optics, and nonlinear photonics. Each tool runs directly in a web browser, with no installation or account required.</p>
+            </div>
         </section>
 
-        <section class="about-section mission">
-            <h2><i class="fas fa-bullseye icon-left"></i>Our Mission: Physics for Everyone</h2>
-            <p>
-                We believe that understanding physics should be accessible, intuitive, and fun. Our core mission is to:
-            </p>
-            <ul>
-                <li><i class="fas fa-check list-icon"></i> Develop high-quality, interactive physics simulations
-                    covering a wide range of topics.</li>
-                <li><i class="fas fa-check list-icon"></i> Make these simulations freely available to students,
-                    educators, and enthusiasts worldwide.</li>
-                <li><i class="fas fa-check list-icon"></i> Ensure accessibility across different devices and platforms
-                    through web-native technologies (HTML, CSS, JavaScript).</li>
-                <li><i class="fas fa-check list-icon"></i> Foster a deeper, more intuitive understanding of physical
-                    concepts through hands-on digital experimentation.</li>
-            </ul>
+        <section class="about-section" aria-labelledby="mission-title">
+            <span class="section-number">02</span>
+            <div>
+                <h2 id="mission-title">Our mission</h2>
+                <p>VisuPhy exists to make optics and laser physics more accessible, intuitive, and useful. The project aims to:</p>
+                <ul class="mission-list">
+                    <li>Develop accurate and practical simulations for optics, lasers, and photonics.</li>
+                    <li>Make every simulation freely available to students, educators, researchers, and engineers.</li>
+                    <li>Help users build intuition through direct interaction with physical models.</li>
+                    <li>Keep the tools easy to access on desktop and mobile devices.</li>
+                </ul>
+            </div>
         </section>
 
-        <section class="about-section philosophy">
-            <h2><i class="fas fa-lightbulb icon-left"></i>The Open Source Spirit</h2>
-            <p>
-                Transparency and collaboration are at the heart of VisuPhy. By being open source, we invite the global
-                community to inspect our code, learn from it, suggest improvements, and even contribute directly. We
-                believe this collaborative approach leads to better, more robust, and more diverse learning tools. Every
-                simulation has its source code readily available on <a href="https://github.com/visuphy/"
-                    target="_blank">GitHub</a>.
-            </p>
+        <section class="about-section" aria-labelledby="open-title">
+            <span class="section-number">03</span>
+            <div>
+                <h2 id="open-title">Open source</h2>
+                <p>VisuPhy is open source because scientific tools should be transparent. Users can inspect the code, understand how a simulation works, report problems, and contribute improvements.</p>
+                <p>The source code for the project and its simulations is available through the <a href="https://github.com/visuphy/" target="_blank" rel="noopener">VisuPhy GitHub organization</a>.</p>
+            </div>
         </section>
 
-        <section class="about-section technology">
-            <h2><i class="fas fa-cogs icon-left"></i>Built for the Web</h2>
-            <p>
-                We leverage the power of modern web technologies – primarily HTML, CSS, and JavaScript – to build our
-                simulations. This choice ensures maximum compatibility and accessibility. Whether you're on a desktop,
-                laptop, tablet, or even a smartphone, you should be able to explore the wonders of physics with just a
-                web browser.
-            </p>
+        <section class="about-section" aria-labelledby="web-title">
+            <span class="section-number">04</span>
+            <div>
+                <h2 id="web-title">Built for the web</h2>
+                <p>The simulations use web technologies such as HTML, CSS, and JavaScript. This keeps access simple: open a link and start experimenting.</p>
+                <p>Some tools are designed for learning, while others support quick calculations, optical design, or early investigation before moving to laboratory work or more advanced software.</p>
+            </div>
         </section>
 
-        <section class="about-section team-link">
-            <h2><i class="fas fa-users icon-left"></i>Meet the Team & Get Involved</h2>
-            <p>
-                VisuPhy is driven by passionate individuals dedicated to physics education. Learn more about the people
-                bringing these simulations to life!
-            </p>
-            <a href="/about-team.html" class="btn btn-primary">Meet Our Team</a>
-            <p style="margin-top: 15px;">
-                Interested in contributing? Check out our <a href="https://github.com/visuphy/" target="_blank">GitHub
-                    organization</a> or get in touch!
-            </p>
+        <section class="about-section get-involved" aria-labelledby="involved-title">
+            <span class="section-number">05</span>
+            <div>
+                <h2 id="involved-title">Get involved</h2>
+                <p>VisuPhy is maintained by people interested in optics, software, and scientific education. Contributions can include physics review, code, interface design, documentation, testing, or new simulation ideas.</p>
+                <div class="about-actions">
+                    <a href="/about-team.html">Meet the team <span>↗</span></a>
+                    <a href="https://github.com/visuphy/" target="_blank" rel="noopener">Contribute on GitHub <span>↗</span></a>
+                    <a href="mailto:visuphy@gmail.com">Contact VisuPhy <span>↗</span></a>
+                </div>
+            </div>
         </section>
-
     </main>
 
-    <!-- Dynamic Footer Include -->
     <div id="footer-placeholder"></div>
-
-    <!-- Script to include Header/Footer -->
     <script src="/layout.js" defer></script>
-
 </body>
-
 </html>

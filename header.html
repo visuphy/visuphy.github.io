@@ -1,30 +1,19 @@
-<header>
+<header class="site-header">
     <div class="header-container">
-        <div class="header-left">
-            <a href="/">
-                <img src="/logo.png" alt="VisuPhy Logo" class="header-logo">
-                <span>VisuPhy <span id="header-snowflake" class="holiday-accent">❄</span></span>
-            </a>
-        </div>
-
-        <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
-            <span class="sr-only">Menu</span>
-            <div class="hamburger-icon">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+        <a href="/" class="brand" aria-label="VisuPhy home">
+            <img src="/logo.png" alt="" class="brand-logo" aria-hidden="true">
+            <span class="brand-name"><span class="brand-visu">Visu</span><span class="brand-phy">Phy</span></span>
+            <small>OPTICS LAB</small>
+        </a>
+        <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false" type="button">
+            <span class="sr-only">Open menu</span>
+            <span class="hamburger-icon" aria-hidden="true"><span class="bar"></span><span class="bar"></span></span>
         </button>
-
-        <nav class="header-nav" id="primary-navigation" data-visible="false">
-            <a href="/" class="nav-link">Simulations</a>
+        <nav class="header-nav" id="primary-navigation" data-visible="false" aria-label="Main navigation">
+            <a href="/#simulations" class="nav-link">Simulations</a>
             <a href="/about-visuphy.html" class="nav-link">About</a>
-            <a href="https://github.com/visuphy" target="_blank" class="nav-link">
-                <i class="fab fa-github"></i> GitHub
-            </a>
-            <a href="https://www.youtube.com/channel/UCyI-ZwieDaHM0x-Z5c3C07g" target="_blank" class="nav-link">
-                <i class="fab fa-youtube"></i> YouTube
-            </a>
+            <a href="/faq" class="nav-link">FAQ</a>
+            <a href="https://github.com/visuphy" target="_blank" rel="noopener" class="nav-link nav-github">GitHub <span aria-hidden="true">↗</span></a>
         </nav>
     </div>
 </header>

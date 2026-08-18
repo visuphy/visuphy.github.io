@@ -1,166 +1,48 @@
-/* --- START OF FILE about-visuphy.css --- */
-
-/* Container for the about project page content */
-.about-project-container {
-    max-width: 900px; /* Slightly narrower for better readability */
-    margin: 30px auto; /* Centering and vertical spacing */
-    padding: 0 20px; /* Horizontal padding */
-    line-height: 1.7; /* Improve readability */
-    color: #333;
+:root {
+    --ink: #071c27;
+    --paper: #f3f4ee;
+    --white: #fbfcf8;
+    --green: #3f6f1d;
+    --red: #b73237;
+    --muted: #596a70;
+    --line: #cdd4cf;
+    --mono: 'DM Mono', monospace;
+    --sans: 'Manrope', system-ui, sans-serif;
 }
 
-.about-project-container h1 {
-    text-align: center;
-    margin-bottom: 40px;
-    color: #2c3e50; /* Slightly different color for emphasis */
-    font-size: 2.4em;
-    border-bottom: 2px solid #e0e0e0;
-    padding-bottom: 15px;
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+
+.about-container { width: min(920px, calc(100% - 48px)); margin: 0 auto; padding: 85px 0 115px; }
+.about-heading { padding-bottom: 55px; border-bottom: 2px solid var(--ink); }
+.about-heading > p:first-child { margin: 0 0 20px; color: var(--green); font: 500 12px var(--mono); letter-spacing: .11em; text-transform: uppercase; }
+.about-heading h1 { margin: 0; font-size: clamp(52px, 7vw, 82px); line-height: 1; letter-spacing: -.06em; font-weight: 650; }
+.about-summary { max-width: 760px; margin: 28px 0 0; color: var(--muted); font-size: 21px; line-height: 1.65; }
+
+.about-section { display: grid; grid-template-columns: 75px 1fr; gap: 28px; padding: 55px 0; border-bottom: 1px solid var(--line); }
+.section-number { padding-top: 8px; color: var(--red); font: 500 12px var(--mono); }
+.about-section h2 { margin: 0 0 22px; font-size: clamp(29px, 3.5vw, 42px); line-height: 1.15; letter-spacing: -.04em; font-weight: 650; }
+.about-section p { max-width: 740px; margin: 0 0 17px; color: var(--muted); font-size: 16px; line-height: 1.82; }
+.about-section p:last-child { margin-bottom: 0; }
+.about-section a { color: #315d19; font-weight: 700; text-underline-offset: 3px; }
+
+.mission-list { margin: 28px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.mission-list li { position: relative; padding: 16px 0 16px 31px; border-bottom: 1px solid var(--line); color: #40545c; font-size: 15px; line-height: 1.65; }
+.mission-list li::before { content: '✓'; position: absolute; left: 2px; top: 16px; color: var(--green); font-weight: 800; }
+
+.get-involved { border-bottom: 0; padding-bottom: 0; }
+.about-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 30px; }
+.about-actions a { display: flex; justify-content: space-between; align-items: center; gap: 15px; min-height: 56px; padding: 13px 15px; border: 1px solid #aebbb4; color: var(--ink); text-decoration: none; font: 500 11px var(--mono); text-transform: uppercase; transition: background .2s, color .2s, transform .2s; }
+.about-actions a:hover { transform: translateY(-2px); background: var(--ink); color: white; }
+
+@media (max-width: 680px) {
+    .about-container { width: calc(100% - 30px); padding: 60px 0 85px; }
+    .about-heading { padding-bottom: 42px; }
+    .about-summary { font-size: 18px; }
+    .about-section { grid-template-columns: 1fr; gap: 13px; padding: 42px 0; }
+    .section-number { padding: 0; }
+    .about-section p { font-size: 16px; }
+    .about-actions { grid-template-columns: 1fr; }
 }
 
-/* Styling for each content section */
-.about-section {
-    margin-bottom: 35px;
-    padding-bottom: 20px;
-    border-bottom: 1px dashed #ddd; /* Subtle separator */
-}
-
-/* Remove bottom border from the last section */
-.about-section:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
-    margin-bottom: 20px; /* Adjust margin for last section */
-}
-
-
-.about-section h2 {
-    font-size: 1.8em;
-    color: #00b327; /* Theme color for headings */
-    margin-bottom: 15px;
-    display: flex; /* Align icon and text */
-    align-items: center;
-}
-
-/* Style for icons next to headings */
-.icon-left {
-    margin-right: 10px;
-    font-size: 0.9em; /* Make icon slightly smaller than text */
-    color: #b00909; /* Slightly brighter blue */
-}
-
-.about-section p {
-    margin-bottom: 15px;
-    color: #444;
-    font-size: 1.05em;
-}
-
-.about-section a {
-    color: #0056b3;
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.2s ease;
-}
-
-.about-section a:hover {
-    color: #003d80;
-    text-decoration: underline;
-}
-
-/* Styling for the bullet point list */
-.about-section ul {
-    list-style: none; /* Remove default bullets */
-    padding-left: 10px; /* Indentation */
-    margin-top: 10px;
-}
-
-.about-section li {
-    margin-bottom: 12px;
-    position: relative; /* For positioning the icon */
-    padding-left: 25px; /* Space for the icon */
-    font-size: 1.05em;
-    color: #444;
-}
-
-.list-icon {
-    position: absolute;
-    left: 0;
-    top: 4px; /* Adjust vertical alignment */
-    color: #28a745; /* Green checkmark color */
-    font-size: 0.9em;
-}
-
-/* Button Styling (basic example, refine as needed) */
-.btn {
-    display: inline-block;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    font-size: 1.1em;
-    text-align: center;
-    text-decoration: none;
-    cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.1s ease;
-}
-
-.btn-primary {
-    background-color: #00801a;
-    color: #ffffff !important;
-    text-decoration: none;
-}
-
-.btn-primary:hover {
-    background-color: #2bef04;
-    color: #ffffff; /* Ensure text color remains white */
-    text-decoration: none; /* Prevent underline on hover */
-    transform: translateY(-2px); /* Subtle lift effect */
-}
-
-/* Specific styling for the team link section */
-.team-link {
-    text-align: center; /* Center button and text */
-}
-
-
-/* Responsive adjustments */
-@media (max-width: 768px) {
-    .about-project-container {
-        padding: 0 15px;
-        margin-top: 20px;
-    }
-    .about-project-container h1 {
-        font-size: 2em;
-        margin-bottom: 30px;
-    }
-    .about-section h2 {
-        font-size: 1.6em;
-    }
-    .about-section p,
-    .about-section li {
-        font-size: 1em;
-    }
-}
-
-@media (max-width: 480px) {
-     .about-project-container {
-        padding: 0 10px;
-        margin-top: 15px;
-    }
-    .about-project-container h1 {
-        font-size: 1.8em;
-        margin-bottom: 25px;
-        padding-bottom: 10px;
-    }
-    .about-section h2 {
-        font-size: 1.4em;
-    }
-     .about-section {
-        margin-bottom: 25px;
-        padding-bottom: 15px;
-    }
-    .btn {
-        font-size: 1em;
-        padding: 8px 16px;
-    }
-}
-
-/* --- END OF FILE about-visuphy.css --- */
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { transition-duration: .01ms !important; } }

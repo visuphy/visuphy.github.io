@@ -1,549 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VisuPhy - Interactive Physics Simulations</title>
+    <meta name="description" content="Free, interactive optics and laser simulations for exploring beam propagation, polarization, ultrafast pulses, diffraction, and nonlinear fiber optics.">
+    <meta name="theme-color" content="#071c27">
+    <meta property="og:title" content="VisuPhy | Interactive optics & laser simulations">
+    <meta property="og:description" content="Free browser-based simulations for Gaussian beams, polarization, diffraction, ultrafast pulses, fiber optics, and nonlinear photonics.">
+    <meta property="og:type" content="website">
+    <title>VisuPhy | Interactive Optics & Laser Simulations</title>
     <link rel="icon" type="image/png" href="favicon.png">
-
-    <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" />
-
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
-
-    <!-- Shared Styles -->
-    <link rel="stylesheet" href="header.css?v=2025122201">
-    <link rel="stylesheet" href="footer.css?v=2025122201">
-    <link rel="stylesheet" href="home.css?v=2026021801">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="header.css?v=20260818">
+    <link rel="stylesheet" href="footer.css?v=20260818">
+    <link rel="stylesheet" href="home.css?v=20260818">
 </head>
-
 <body>
-    <!-- Dynamic Header Include -->
     <div id="header-placeholder"></div>
-
-    <!-- Hero Section - Holiday Edition! -->
-    <section class="hero holiday-hero">
-        <div class="hero-background"></div>
-        <!-- Snowflakes container -->
-        <div id="snowflakes" class="snowflakes" aria-hidden="true">
-            <div class="snowflake">❄</div>
-            <div class="snowflake">❅</div>
-            <div class="snowflake">❆</div>
-            <div class="snowflake">❄</div>
-            <div class="snowflake">❅</div>
-            <div class="snowflake">❆</div>
-            <div class="snowflake">❄</div>
-            <div class="snowflake">❅</div>
-            <div class="snowflake">❆</div>
-            <div class="snowflake">❄</div>
-            <div class="snowflake">❅</div>
-            <div class="snowflake">❆</div>
-        </div>
-        <div class="hero-content">
-            <h1 class="hero-title holiday-title">
-                VisuPhy
-            </h1>
-            <p class="hero-description holiday-description">
-                Explore the fascinating world of physics through interactive, browser-based simulations.
-                Open source, educational, and built with passion.<span id="holiday-message"><br><br> ❄ Wishing you a
-                    joyful holiday season!
-                    ❄</span>
-            </p>
-            <div class="hero-badges">
-                <span class="badge badge-open">
-                    <i class="fas fa-code-branch"></i> Open Source
-                </span>
-                <span class="badge badge-free">
-                    <i class="fas fa-gift"></i> Free
-                </span>
-                <span class="badge badge-browser">
-                    <i class="fas fa-globe"></i> Browser-Based
-                </span>
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-grid"></div>
+            <div class="hero-glow hero-glow-one"></div>
+            <div class="hero-glow hero-glow-two"></div>
+            <div class="shell hero-layout">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span></span> Free and open-source</p>
+                    <h1 id="hero-title">Interactive simulations for <em>optics and lasers.</em></h1>
+                    <p class="hero-lede">VisuPhy provides browser-based tools for Gaussian beams, polarization, diffraction, ultrafast pulses, fiber optics, and nonlinear photonics. No installation or account is required.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#simulations">Explore simulations <span aria-hidden="true">↘</span></a>
+                        <a class="button button-ghost" href="https://github.com/visuphy" target="_blank" rel="noopener">View the source <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="hero-proof" aria-label="Platform highlights"><span><i></i>No install</span><span><i></i>Open source</span><span><i></i>Free to use</span></div>
+                </div>
+                <a class="featured-showcase" href="/BeamBench" aria-label="Open BeamBench, the featured simulation">
+                    <img src="/BeamBench/Screenshot.webp" alt="BeamBench 3D optical simulation workspace">
+                    <span class="showcase-shade"></span>
+                    <span class="showcase-top"><span>FEATURED SIMULATION</span><b>BEAMBENCH · BETA</b></span>
+                    <span class="showcase-copy">
+                        <small>3D OPTICAL DESIGN TOOL</small>
+                        <strong>BeamBench</strong>
+                        <span>Open simulation <b>↗</b></span>
+                    </span>
+                </a>
             </div>
-        </div>
-    </section>
-
-    <main class="home-container">
-        <section class="featured-section">
-            <h2 class="section-title">
-                Interactive Physics Simulations
-            </h2>
-            <p class="section-subtitle">
-                Built by the community on
-                <a href="https://github.com/visuphy/" target="_blank" class="highlight-link">GitHub</a>
-            </p>
+            <div class="shell signal-strip" aria-label="VisuPhy at a glance">
+                <div><strong>09</strong><span>optics<br>simulations</span></div><div><strong>100%</strong><span>browser<br>based</span></div><div><strong>0</strong><span>accounts<br>required</span></div>
+            </div>
         </section>
 
-        <div class="simulations-grid">
-            <!-- BeamBench Card -->
-            <article class="simulation-card">
-                <a href="/BeamBench" class="card-link">
-                    <div class="card-image-wrapper">
-                        <img src="/BeamBench/Screenshot.webp" alt="BeamBench - 3D Optical Sandbox" class="card-image">
-                        <div class="card-overlay">
-                            <span class="card-category">Optics</span>
-                            <span class="card-category">beta</span>
-                        </div>
-                        <div class="card-back">
-                            <div class="card-back-content">
-                                <p class="card-description">
-                                    Design and simulate complex optical systems in a 3D sandbox, visualizing Gaussian
-                                    beam
-                                    propagation and polarization in real-time.
-                                </p>
-                                <span class="card-cta">Open Simulation <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <h3 class="card-title">BeamBench - 3D Optical Sandbox</h3>
-                    </div>
-                </a>
-                <div class="card-meta">
-                    <div class="meta-author">
-                        Author: <a href="https://github.com/Hussein-Tofaili" target="_blank">Hussein-Tofaili</a>
-                    </div>
-                    <a href="#" class="meta-updated" target="_blank" title="View commit history">
-                        <i class="fas fa-history"></i> <span class="last-updated">Loading...</span>
-                    </a>
-                    <div class="meta-actions">
-                        <a href="https://github.com/visuphy/BeamBench" target="_blank" class="action-button"
-                            title="View Source">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <button class="action-button share-button" title="Share">
-                            <i class="fas fa-share-alt"></i>
-                        </button>
-                    </div>
+        <section class="tools-section" id="simulations" aria-labelledby="tools-title">
+            <div class="shell">
+                <div class="library-toolbar">
+                    <div><p class="eyebrow dark"><span></span> 9 interactive tools</p><h2 id="tools-title">Simulation library</h2></div>
+                    <label class="simulation-search" for="simulation-search">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
+                        <span class="sr-only">Search simulations</span>
+                        <input id="simulation-search" type="search" placeholder="Search simulations…" autocomplete="off">
+                        <kbd>/</kbd>
+                    </label>
                 </div>
-            </article>
-
-            <!-- Gaussian Beam Card -->
-            <article class="simulation-card">
-                <a href="/Gaussianbeam" class="card-link">
-                    <div class="card-image-wrapper">
-                        <img src="/Gaussianbeam/Screenshot.webp" alt="Gaussian Beam Simulation" class="card-image">
-                        <div class="card-overlay">
-                            <span class="card-category">Optics</span>
-                        </div>
-                        <div class="card-back">
-                            <div class="card-back-content">
-                                <p class="card-description">
-                                    Simulate laser beam propagation through optical elements using ABCD matrix
-                                    formalism.
-                                </p>
-                                <span class="card-cta">Open Simulation <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <h3 class="card-title">Gaussian Beam Propagation</h3>
-                    </div>
-                </a>
-                <div class="card-meta">
-                    <div class="meta-author">
-                        Author: <a href="https://github.com/Hussein-Tofaili" target="_blank">Hussein-Tofaili</a>
-                    </div>
-                    <a href="#" class="meta-updated" target="_blank" title="View commit history">
-                        <i class="fas fa-history"></i> <span class="last-updated">Loading...</span>
-                    </a>
-                    <div class="meta-actions">
-                        <a href="https://github.com/visuphy/Gaussianbeam" target="_blank" class="action-button"
-                            title="View Source">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <button class="action-button share-button" title="Share">
-                            <i class="fas fa-share-alt"></i>
-                        </button>
-                    </div>
+                <div class="tool-filters" role="group" aria-label="Filter simulations">
+                    <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All tools <span>09</span></button>
+                    <button class="filter-button" type="button" data-filter="beam" aria-pressed="false">Beam optics</button>
+                    <button class="filter-button" type="button" data-filter="ultrafast" aria-pressed="false">Ultrafast</button>
+                    <button class="filter-button" type="button" data-filter="wave" aria-pressed="false">Wave optics</button>
+                    <button class="filter-button" type="button" data-filter="nonlinear" aria-pressed="false">Nonlinear & fiber</button>
                 </div>
-            </article>
-
-            <!-- Polarization Card -->
-            <article class="simulation-card">
-                <a href="/Polarization" class="card-link">
-                    <div class="card-image-wrapper">
-                        <img src="/Polarization/Screenshot.webp" alt="Polarization Simulation" class="card-image">
-                        <div class="card-overlay">
-                            <span class="card-category">Optics</span>
-                        </div>
-                        <div class="card-back">
-                            <div class="card-back-content">
-                                <p class="card-description">
-                                    Visualize light polarization changes through optical elements using Jones Calculus.
-                                </p>
-                                <span class="card-cta">Open Simulation <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <h3 class="card-title">Polarization 3D Simulation</h3>
-                    </div>
-                </a>
-                <div class="card-meta">
-                    <div class="meta-author">
-                        Author: <a href="https://github.com/Hussein-Tofaili" target="_blank">Hussein-Tofaili</a>
-                    </div>
-                    <a href="#" class="meta-updated" target="_blank" title="View commit history">
-                        <i class="fas fa-history"></i> <span class="last-updated">Loading...</span>
-                    </a>
-                    <div class="meta-actions">
-                        <a href="https://github.com/visuphy/Polarization" target="_blank" class="action-button"
-                            title="View Source">
-                            <i class="fab fa-github"></i>
+                <div class="tools-grid">
+                    <article class="tool-card tool-featured" data-category="beam">
+                        <a href="/BeamBench" class="tool-link" aria-label="Open BeamBench">
+                            <div class="tool-visual bench-visual"><img src="/BeamBench/Screenshot.webp" alt="BeamBench 3D optical workspace" class="tool-image"><span class="visual-index">01 / 09</span><span class="visual-caption">REAL-TIME 3D WORKSPACE</span></div>
+                            <div class="tool-content"><div class="tool-tags"><span>Beam optics</span><span class="status-beta">Beta</span></div><h3>BeamBench</h3><p>Build complete optical systems in a 3D sandbox. Place elements and inspect Gaussian beam propagation and polarization in real time.</p></div>
                         </a>
-                        <button class="action-button share-button" title="Share">
-                            <i class="fas fa-share-alt"></i>
-                        </button>
-                    </div>
+                        <div class="tool-meta" data-repo="visuphy/BeamBench"><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span><a class="tool-updated" href="https://github.com/visuphy/BeamBench/commits" target="_blank" rel="noopener"><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
+                    <article class="tool-card" data-category="beam">
+                        <a href="/Gaussianbeam" class="tool-link" aria-label="Open Gaussian Beam Propagation"><div class="tool-visual gaussian-visual"><img src="/Gaussianbeam/Screenshot.webp" alt="Gaussian beam propagation simulation" class="tool-image"><span class="visual-index">02</span></div><div class="tool-content"><div class="tool-tags"><span>Beam optics</span><span>ABCD</span></div><h3>Gaussian Beam Propagation</h3><p>Model beam evolution through lenses and free space with ABCD matrices.</p></div></a>
+                        <div class="tool-meta" data-repo="visuphy/Gaussianbeam"><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span><a class="tool-updated" href="https://github.com/visuphy/Gaussianbeam/commits" target="_blank" rel="noopener"><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
+                    <article class="tool-card" data-category="wave">
+                        <a href="/Polarization" class="tool-link" aria-label="Open Polarization 3D"><div class="tool-visual polarization-visual"><img src="/Polarization/Screenshot.webp" alt="Three-dimensional polarization simulation" class="tool-image"><span class="visual-index">03</span></div><div class="tool-content"><div class="tool-tags"><span>Polarization</span><span>Jones calculus</span></div><h3>Polarization 3D</h3><p>See polarization states evolve through waveplates, polarizers, and analyzers.</p></div></a>
+                        <div class="tool-meta" data-repo="visuphy/Polarization"><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span><a class="tool-updated" href="https://github.com/visuphy/Polarization/commits" target="_blank" rel="noopener"><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
+                    <article class="tool-card" data-category="ultrafast">
+                        <a href="/LaserPulseSimulator" class="tool-link" aria-label="Open Laser Pulse Simulator"><div class="tool-visual pulse-visual"><img src="/LaserPulseSimulator/Screenshot.webp" alt="Laser pulse simulator" class="tool-image"><span class="visual-index">04</span></div><div class="tool-content"><div class="tool-tags"><span>Ultrafast</span><span>Time domain</span></div><h3>Laser Pulse Simulator</h3><p>Connect spectral components, phase, dispersion, and temporal pulse shape.</p></div></a>
+                        <div class="tool-meta" data-repo="visuphy/LaserPulseSimulator"><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span><a class="tool-updated" href="https://github.com/visuphy/LaserPulseSimulator/commits" target="_blank" rel="noopener"><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
+                    <article class="tool-card" data-category="ultrafast">
+                        <a href="/PulseDispersionAnalyzer/" class="tool-link" aria-label="Open Pulse Dispersion Analyzer"><div class="tool-visual dispersion-visual"><img src="/PulseDispersionAnalyzer/static/Screenshot.webp" alt="Ultrafast pulse dispersion analyzer" class="tool-image"><span class="visual-index">05</span></div><div class="tool-content"><div class="tool-tags"><span>Ultrafast</span><span>Dispersion</span></div><h3>Pulse Dispersion Analyzer</h3><p>Calculate the temporal shape of a pulse from material dispersion coefficients.</p></div></a>
+                        <div class="tool-meta" data-repo="visuphy/PulseDispersionAnalyzer"><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span><a class="tool-updated" href="https://github.com/visuphy/PulseDispersionAnalyzer/commits" target="_blank" rel="noopener"><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
+                    <article class="tool-card" data-category="ultrafast wave">
+                        <a href="/MultiPulseInterference/" class="tool-link" aria-label="Open Multi-Pulse Interference"><div class="tool-visual interference-visual"><img src="/MultiPulseInterference/static/Screenshot.webp" alt="Multi-pulse interference analyzer" class="tool-image"><span class="visual-index">06</span></div><div class="tool-content"><div class="tool-tags"><span>Ultrafast</span><span>Interference</span></div><h3>Multi-Pulse Interference</h3><p>Compare temporal and spectral interference between multiple laser pulses.</p></div></a>
+                        <div class="tool-meta" data-repo="visuphy/MultiPulseInterference"><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span><a class="tool-updated" href="https://github.com/visuphy/MultiPulseInterference/commits" target="_blank" rel="noopener"><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
+                    <article class="tool-card" data-category="nonlinear">
+                        <a href="/BIntegralFiberCalculator/" class="tool-link" aria-label="Open B-Integral Fiber Calculator"><div class="tool-visual fiber-visual"><img src="/BIntegralFiberCalculator/Screenshot.webp" alt="B-Integral fiber calculator" class="tool-image"><span class="visual-index">07</span></div><div class="tool-content"><div class="tool-tags"><span>Fiber optics</span><span>Nonlinear</span></div><h3>B-Integral Calculator</h3><p>Track cumulative nonlinear phase through a chain of custom fiber sections.</p></div></a>
+                        <div class="tool-meta" data-repo="visuphy/BIntegralFiberCalculator"><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span><a class="tool-updated" href="https://github.com/visuphy/BIntegralFiberCalculator/commits" target="_blank" rel="noopener"><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
+                    <article class="tool-card" data-category="wave">
+                        <a href="/DiffractionGrating/" class="tool-link" aria-label="Open Diffraction Grating Simulator"><div class="tool-visual diffraction-visual"><img src="/DiffractionGrating/Screenshot.webp" alt="Diffraction grating simulation" class="tool-image"><span class="visual-index">08</span></div><div class="tool-content"><div class="tool-tags"><span>Wave optics</span><span>Diffraction</span></div><h3>Diffraction Grating</h3><p>Visualize diffraction orders and see how wavelength and spacing shape the pattern.</p></div></a>
+                        <div class="tool-meta" data-repo="visuphy/DiffractionGrating"><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span><a class="tool-updated" href="https://github.com/visuphy/DiffractionGrating/commits" target="_blank" rel="noopener"><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
+                    <article class="tool-card" data-category="nonlinear ultrafast">
+                        <a href="/NLSEsolver/" class="tool-link" aria-label="Open NLSE Solver"><div class="tool-visual nlse-visual"><img src="/NLSEsolver/static/Screenshot.webp" alt="Nonlinear Schrödinger equation solver" class="tool-image"><span class="visual-index">09</span></div><div class="tool-content"><div class="tool-tags"><span>Nonlinear</span><span>GNLSE</span></div><h3>NLSE Solver</h3><p>Simulate ultrashort pulse propagation through nonlinear dispersive fibers.</p></div></a>
+                        <div class="tool-meta" data-repo="visuphy/NLSEsolver"><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span><a class="tool-updated" href="https://github.com/visuphy/NLSEsolver/commits" target="_blank" rel="noopener"><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
                 </div>
-            </article>
-
-            <!-- Laser Pulse Card -->
-            <article class="simulation-card">
-                <a href="/LaserPulseSimulator" class="card-link">
-                    <div class="card-image-wrapper">
-                        <img src="/LaserPulseSimulator/Screenshot.webp" alt="Laser Pulse Simulator" class="card-image">
-                        <div class="card-overlay">
-                            <span class="card-category">Ultrafast</span>
-                        </div>
-                        <div class="card-back">
-                            <div class="card-back-content">
-                                <p class="card-description">
-                                    Explore how laser pulses form from spectral components and dispersion effects.
-                                </p>
-                                <span class="card-cta">Open Simulation <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <h3 class="card-title">Laser Pulse Simulator</h3>
-                    </div>
-                </a>
-                <div class="card-meta">
-                    <div class="meta-author">
-                        Author: <a href="https://github.com/Hussein-Tofaili" target="_blank">Hussein-Tofaili</a>
-                    </div>
-                    <a href="#" class="meta-updated" target="_blank" title="View commit history">
-                        <i class="fas fa-history"></i> <span class="last-updated">Loading...</span>
-                    </a>
-                    <div class="meta-actions">
-                        <a href="https://github.com/visuphy/LaserPulseSimulator" target="_blank" class="action-button"
-                            title="View Source">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <button class="action-button share-button" title="Share">
-                            <i class="fas fa-share-alt"></i>
-                        </button>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Pulse Dispersion Analyzer Card -->
-            <article class="simulation-card">
-                <a href="https://visuphy.org/PulseDispersionAnalyzer/" class="card-link">
-                    <div class="card-image-wrapper">
-                        <img src="/PulseDispersionAnalyzer/static/Screenshot.webp" alt="Pulse Dispersion Analyzer"
-                            class="card-image">
-                        <div class="card-overlay">
-                            <span class="card-category">Ultrafast</span>
-                        </div>
-                        <div class="card-back">
-                            <div class="card-back-content">
-                                <p class="card-description">
-                                    Calculate ultrafast pulse temporal shape from dispersion coefficients
-                                    quantitatively.
-                                </p>
-                                <span class="card-cta">Open Simulation <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <h3 class="card-title">Ultrafast Pulse Dispersion Analyzer</h3>
-                    </div>
-                </a>
-                <div class="card-meta">
-                    <div class="meta-author">
-                        Author: <a href="https://github.com/Hussein-Tofaili" target="_blank">Hussein-Tofaili</a>
-                    </div>
-                    <a href="#" class="meta-updated" target="_blank" title="View commit history">
-                        <i class="fas fa-history"></i> <span class="last-updated">Loading...</span>
-                    </a>
-                    <div class="meta-actions">
-                        <a href="https://github.com/visuphy/PulseDispersionAnalyzer" target="_blank"
-                            class="action-button" title="View Source">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <button class="action-button share-button" title="Share">
-                            <i class="fas fa-share-alt"></i>
-                        </button>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Multi-Pulse Interference Analyzer Card -->
-            <article class="simulation-card">
-                <a href="https://visuphy.org/MultiPulseInterference/" class="card-link">
-                    <div class="card-image-wrapper">
-                        <img src="/MultiPulseInterference/static/Screenshot.webp"
-                            alt="Multi-Pulse Interference Analyzer" class="card-image">
-                        <div class="card-overlay">
-                            <span class="card-category">Ultrafast</span>
-                        </div>
-                        <div class="card-back">
-                            <div class="card-back-content">
-                                <p class="card-description">
-                                    Simulate and analyze the temporal and spectral interference patterns of multiple
-                                    laser
-                                    pulses with different dispersion characteristics.
-                                </p>
-                                <span class="card-cta">Open Simulation <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <h3 class="card-title">Multi-Pulse Interference Analyzer</h3>
-                    </div>
-                </a>
-                <div class="card-meta">
-                    <div class="meta-author">
-                        Author: <a href="https://github.com/Hussein-Tofaili" target="_blank">Hussein-Tofaili</a>
-                    </div>
-                    <a href="#" class="meta-updated" target="_blank" title="View commit history">
-                        <i class="fas fa-history"></i> <span class="last-updated">Loading...</span>
-                    </a>
-                    <div class="meta-actions">
-                        <a href="https://github.com/visuphy/MultiPulseInterference" target="_blank"
-                            class="action-button" title="View Source">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <button class="action-button share-button" title="Share">
-                            <i class="fas fa-share-alt"></i>
-                        </button>
-                    </div>
-                </div>
-            </article>
-
-            <!-- B-Integral Calculator in Fibers Card -->
-            <article class="simulation-card">
-                <a href="https://visuphy.org/BIntegralFiberCalculator/" class="card-link">
-                    <div class="card-image-wrapper">
-                        <img src="/BIntegralFiberCalculator/Screenshot.webp" alt="B-Integral Calculator in Fibers"
-                            class="card-image">
-                        <div class="card-overlay">
-                            <span class="card-category">Fiber-Optics</span>
-                        </div>
-                        <div class="card-back">
-                            <div class="card-back-content">
-                                <p class="card-description">
-                                    Calculates the cumulative nonlinear phase shift (B-Integral) for a user-defined
-                                    series of
-                                    fiber sections.
-                                </p>
-                                <span class="card-cta">Open Simulation <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <h3 class="card-title">B-Integral Calculator in Fibers</h3>
-                    </div>
-                </a>
-                <div class="card-meta">
-                    <div class="meta-author">
-                        Author: <a href="https://github.com/Hussein-Tofaili" target="_blank">Hussein-Tofaili</a>
-                    </div>
-                    <a href="#" class="meta-updated" target="_blank" title="View commit history">
-                        <i class="fas fa-history"></i> <span class="last-updated">Loading...</span>
-                    </a>
-                    <div class="meta-actions">
-                        <a href="https://github.com/visuphy/BIntegralFiberCalculator" target="_blank"
-                            class="action-button" title="View Source">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <button class="action-button share-button" title="Share">
-                            <i class="fas fa-share-alt"></i>
-                        </button>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Diffraction Grating Simulator Card -->
-            <article class="simulation-card">
-                <a href="https://visuphy.org/DiffractionGrating/" class="card-link">
-                    <div class="card-image-wrapper">
-                        <img src="/DiffractionGrating/Screenshot.webp" alt="Diffraction Grating Simulator"
-                            class="card-image">
-                        <div class="card-overlay">
-                            <span class="card-category">Optics</span>
-                        </div>
-                        <div class="card-back">
-                            <div class="card-back-content">
-                                <p class="card-description">
-                                    A real-time visualization of the diffraction pattern generated when light interacts
-                                    with a
-                                    grating.
-                                </p>
-                                <span class="card-cta">Open Simulation <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <h3 class="card-title">Diffraction Grating Simulator</h3>
-                    </div>
-                </a>
-                <div class="card-meta">
-                    <div class="meta-author">
-                        Author: <a href="https://github.com/Hussein-Tofaili" target="_blank">Hussein-Tofaili</a>
-                    </div>
-                    <a href="#" class="meta-updated" target="_blank" title="View commit history">
-                        <i class="fas fa-history"></i> <span class="last-updated">Loading...</span>
-                    </a>
-                    <div class="meta-actions">
-                        <a href="https://github.com/visuphy/DiffractionGrating" target="_blank" class="action-button"
-                            title="View Source">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <button class="action-button share-button" title="Share">
-                            <i class="fas fa-share-alt"></i>
-                        </button>
-                    </div>
-                </div>
-            </article>
-
-            <!-- NLSE Solver Card -->
-            <article class="simulation-card">
-                <a href="https://visuphy.org/NLSEsolver/" class="card-link">
-                    <div class="card-image-wrapper">
-                        <img src="/NLSEsolver/static/Screenshot.webp" alt="NLSE Solver" class="card-image">
-                        <div class="card-overlay">
-                            <span class="card-category">Ultrafast</span>
-                            <span class="card-category">Fiber-Optics</span>
-                        </div>
-                        <div class="card-back">
-                            <div class="card-back-content">
-                                <p class="card-description">
-                                    Simulates the propagation of ultrashort optical pulses in nonlinear fibers by
-                                    numerically
-                                    solving the generalized Nonlinear Schrödinger Equation (GNLSE).
-                                </p>
-                                <span class="card-cta">Open Simulation <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <h3 class="card-title">NLSE Solver</h3>
-                    </div>
-                </a>
-                <div class="card-meta">
-                    <div class="meta-author">
-                        Author: <a href="https://github.com/Hussein-Tofaili" target="_blank">Hussein-Tofaili</a>
-                    </div>
-                    <a href="#" class="meta-updated" target="_blank" title="View commit history">
-                        <i class="fas fa-history"></i> <span class="last-updated">Loading...</span>
-                    </a>
-                    <div class="meta-actions">
-                        <a href="https://github.com/visuphy/NLSEsolver" target="_blank" class="action-button"
-                            title="View Source">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <button class="action-button share-button" title="Share">
-                            <i class="fas fa-share-alt"></i>
-                        </button>
-                    </div>
-                </div>
-            </article>
-        </div>
+                <p class="filter-empty" role="status" aria-live="polite" hidden>No simulations match your search.</p>
+            </div>
+        </section>
+        <section class="home-info-section" aria-labelledby="home-info-title">
+            <div class="shell home-info-layout">
+                <h2 id="home-info-title">About VisuPhy</h2>
+                <div><p>VisuPhy is an open-source project that develops free, interactive simulations for optics, lasers, and photonics. The tools support learning, teaching, quick calculations, and early optical design work.</p><a href="/about-visuphy.html">Read about the project <span>↗</span></a></div>
+            </div>
+        </section>
     </main>
-
-    <!-- Dynamic Footer Include -->
     <div id="footer-placeholder"></div>
-
-    <!-- Script to include Header/Footer -->
     <script src="/layout.js" defer></script>
-
-    <!-- Script to fetch GitHub last updated dates -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const cards = document.querySelectorAll('.simulation-card');
-
-            cards.forEach(card => {
-                const githubLinkElement = card.querySelector('.meta-actions a[href*="github.com"]');
-                const updatedLinkElement = card.querySelector('.meta-updated');
-                const updatedTextSpan = card.querySelector('.last-updated');
-
-                if (!githubLinkElement || !updatedLinkElement || !updatedTextSpan) {
-                    if (updatedTextSpan) updatedTextSpan.textContent = 'Info unavailable';
-                    return;
-                }
-
-                const repoUrl = githubLinkElement.getAttribute('href');
-                const repoPath = new URL(repoUrl).pathname.substring(1);
-                const apiUrl = `https://api.github.com/repos/${repoPath}/commits`;
-                const commitsUrl = `${repoUrl}/commits`;
-
-                updatedLinkElement.setAttribute('href', commitsUrl);
-
-                fetch(apiUrl)
-                    .then(response => {
-                        if (!response.ok) throw new Error(`Network error for ${repoPath}`);
-                        return response.json();
-                    })
-                    .then(data => {
-                        if (data && data.length > 0) {
-                            // FILTER LOGIC: Find the first commit that DOESN'T have [skip-update]
-                            const realCommit = data.find(commit =>
-                                !commit.commit.message.includes('[skip-update]')
-                            ) || data[0]; // Fallback to latest if all are skipped
-
-                            const lastCommitDate = new Date(realCommit.commit.committer.date);
-                            const formattedDate = lastCommitDate.toLocaleDateString('en-US', {
-                                year: 'numeric',
-                                month: 'long',
-                                day: 'numeric'
-                            });
-                            updatedTextSpan.textContent = `Updated on ${formattedDate}`;
-                        } else {
-                            updatedTextSpan.textContent = 'No commits found';
-                            updatedLinkElement.style.pointerEvents = 'none';
-                        }
-                    })
-                    .catch(error => {
-                        console.error('Error fetching commit data:', error);
-                        updatedTextSpan.textContent = 'Update date unavailable';
-                        updatedLinkElement.style.pointerEvents = 'none';
-                        updatedLinkElement.removeAttribute('href');
-                    });
-            });
-        });
-
-        // Holiday elements visibility (Dec 22 - Jan 2)
-        (function () {
-            const today = new Date();
-            const month = today.getMonth(); // 0-11
-            const day = today.getDate();
-            const isHolidayPeriod = (month === 11 && day >= 22) || (month === 0 && day <= 2);
-
-            if (!isHolidayPeriod) {
-                const holidayElements = [
-                    'holiday-message',
-                    'snowflakes',
-                    'badge-snowflake',
-                    'header-snowflake',
-                    'footer-holiday'
-                ];
-                holidayElements.forEach(id => {
-                    const el = document.getElementById(id);
-                    if (el) el.style.display = 'none';
-                });
-            }
-        })();
-    </script>
+    <script src="/home.js" defer></script>
 </body>
-
 </html>
