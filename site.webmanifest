@@ -1,0 +1,17 @@
+{
+  "name": "VisuPhy",
+  "short_name": "VisuPhy",
+  "description": "Interactive simulations for optics, lasers, and photonics.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#071c27",
+  "theme_color": "#071c27",
+  "icons": [
+    {
+      "src": "/images/logo.webp?v=20260826-3",
+      "sizes": "1989x1989",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}

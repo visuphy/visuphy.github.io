@@ -1,4 +1,13 @@
 document.addEventListener('DOMContentLoaded', () => {
+    const heroLogo = document.querySelector('.hero-logo');
+    const startLogoAnimation = () => heroLogo?.classList.add('logo-ready');
+
+    if (document.readyState === 'complete') {
+        startLogoAnimation();
+    } else {
+        window.addEventListener('load', startLogoAnimation, { once: true });
+    }
+
     const buttons = [...document.querySelectorAll('.filter-button')];
     const cards = [...document.querySelectorAll('.tool-card')];
     const emptyState = document.querySelector('.filter-empty');

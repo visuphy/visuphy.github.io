@@ -52,7 +52,7 @@ function includeHTML(elementId, filePath, callback) {
 
 
 // Main execution block that runs after the initial page is loaded
-const sharedMarkupVersion = '20260825-2';
+const sharedMarkupVersion = '20260826-3';
 
 document.addEventListener('DOMContentLoaded', () => {
     // Load the header, and THEN initialize the mobile menu using the callback
