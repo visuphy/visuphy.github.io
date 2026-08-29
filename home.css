@@ -47,12 +47,12 @@ a { color: inherit; }
 .logo-character { position: absolute; z-index: 2; top: 50%; transform: translateY(-50%); }
 .logo-character img { display: block; width: 100%; height: auto; opacity: 0; filter: drop-shadow(0 0 10px rgba(103,232,210,.12)); }
 .hero-logo.logo-ready::after { animation: logoBeamSweep 6s ease-in-out 1.2s infinite; }
-.hero-logo.logo-ready .logo-character { animation: logoPieceFloat 5.5s ease-in-out calc(var(--reveal-delay) + .75s) infinite; }
+.hero-logo.logo-ready .logo-character { animation: logoPieceFloat 5.5s ease-in-out var(--float-delay) infinite; }
 .hero-logo.logo-ready .logo-character img { animation: logoPieceReveal .75s cubic-bezier(.2,.8,.2,1) var(--reveal-delay) forwards; }
-.logo-bra { left: 0; width: 22%; --logo-lift: -7px; --reveal-delay: .18s; }
-.logo-apple { left: 21.5%; width: 36%; --logo-lift: -12px; --reveal-delay: 0s; }
-.logo-slash { left: 54%; width: 23%; --logo-lift: -9px; --reveal-delay: .36s; }
-.logo-ket { left: 76%; width: 24%; --logo-lift: -6px; --reveal-delay: .54s; }
+.logo-bra { left: 0; width: 22%; --logo-lift: -7px; --reveal-delay: .18s; --float-delay: 1.35s; }
+.logo-apple { left: 21.5%; width: 36%; --logo-lift: -12px; --reveal-delay: 0s; --float-delay: 1.65s; }
+.logo-slash { left: 54%; width: 23%; --logo-lift: -9px; --reveal-delay: .36s; --float-delay: 1.95s; }
+.logo-ket { left: 76%; width: 24%; --logo-lift: -6px; --reveal-delay: .54s; --float-delay: 2.25s; }
 @keyframes logoPieceReveal { from { opacity: 0; transform: translateY(18px) scale(.92); } to { opacity: 1; transform: translateY(0) scale(1); } }
 @keyframes logoPieceFloat { 0%,100% { transform: translateY(-50%); } 50% { transform: translateY(calc(-50% + var(--logo-lift))); } }
 @keyframes logoBeamSweep { 0%,14% { opacity: 0; transform: translateX(-7%) scaleX(.08); } 28%,50% { opacity: .75; } 64% { opacity: 0; transform: translateX(7%) scaleX(1); } 100% { opacity: 0; transform: translateX(7%) scaleX(1); } }
