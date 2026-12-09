@@ -22,7 +22,13 @@
         <loc>https://visuphy.org/Polarization/</loc>
     </url>
     <url>
+        <loc>https://visuphy.org/CavitySimulator/</loc>
+    </url>
+    <url>
         <loc>https://visuphy.org/LaserPulseSimulator/</loc>
+    </url>
+    <url>
+        <loc>https://visuphy.org/LaserPulseCalculator/</loc>
     </url>
     <url>
         <loc>https://visuphy.org/PulseDispersionAnalyzer/</loc>

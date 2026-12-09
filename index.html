@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Free, interactive optics and laser simulations for exploring beam propagation, polarization, ultrafast pulses, diffraction, and nonlinear fiber optics.">
+    <meta name="description" content="Free, interactive optics and laser simulations for exploring beam propagation, laser cavities, polarization, ultrafast pulses, diffraction, and nonlinear fiber optics.">
     <meta name="theme-color" content="#071c27">
     <meta property="og:title" content="VisuPhy | Interactive optics & laser simulations">
-    <meta property="og:description" content="Free browser-based simulations for Gaussian beams, polarization, diffraction, ultrafast pulses, fiber optics, and nonlinear photonics.">
+    <meta property="og:description" content="Free browser-based simulations for Gaussian beams, laser cavities, polarization, diffraction, ultrafast pulses, fiber optics, and nonlinear photonics.">
     <meta property="og:type" content="website">
     <title>VisuPhy | Interactive Optics & Laser Simulations</title>
     <link rel="icon" type="image/webp" href="/images/logo.webp?v=20260826-3">
@@ -31,7 +31,7 @@
                 <div class="hero-copy">
                     <p class="eyebrow"><span></span> Free and open-source</p>
                     <h1 id="hero-title">Interactive simulations for <em>optics and lasers.</em></h1>
-                    <p class="hero-lede">VisuPhy provides browser-based tools for Gaussian beams, polarization, diffraction, ultrafast pulses, fiber optics, and nonlinear photonics. No installation or account is required.</p>
+                    <p class="hero-lede">VisuPhy provides browser-based tools for Gaussian beams, laser cavities, polarization, diffraction, ultrafast pulses, fiber optics, and nonlinear photonics. No installation or account is required.</p>
                     <div class="hero-actions">
                         <a class="button button-primary" href="#simulations">Explore simulations <span aria-hidden="true">↘</span></a>
                         <a class="button button-ghost" href="https://github.com/visuphy" target="_blank" rel="noopener"><span>View the source</span><i class="fa-brands fa-github" aria-hidden="true"></i></a>
@@ -46,14 +46,14 @@
                 </div>
             </div>
             <div class="shell signal-strip" aria-label="VisuPhy at a glance">
-                <div><strong>09</strong><span>optics<br>simulations</span></div><div><strong>100%</strong><span>browser<br>based</span></div><div><strong>0</strong><span>accounts<br>required</span></div>
+                <div><strong>11</strong><span>optics<br>simulations</span></div><div><strong>100%</strong><span>browser<br>based</span></div><div><strong>0</strong><span>accounts<br>required</span></div>
             </div>
         </section>
 
         <section class="tools-section" id="simulations" aria-labelledby="tools-title">
             <div class="shell">
                 <div class="library-toolbar">
-                    <div><p class="eyebrow dark"><span></span> 9 interactive tools</p><h2 id="tools-title">Simulation library</h2></div>
+                    <div><p class="eyebrow dark"><span></span> 11 interactive tools</p><h2 id="tools-title">Simulation library</h2></div>
                     <label class="simulation-search" for="simulation-search">
                         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
                         <span class="sr-only">Search simulations</span>
@@ -62,7 +62,7 @@
                     </label>
                 </div>
                 <div class="tool-filters" role="group" aria-label="Filter simulations">
-                    <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All tools <span>09</span></button>
+                    <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All tools <span>11</span></button>
                     <button class="filter-button" type="button" data-filter="beam" aria-pressed="false">Beam optics</button>
                     <button class="filter-button" type="button" data-filter="ultrafast" aria-pressed="false">Ultrafast</button>
                     <button class="filter-button" type="button" data-filter="wave" aria-pressed="false">Wave optics</button>
@@ -71,7 +71,7 @@
                 <div class="tools-grid">
                     <article class="tool-card tool-featured" data-category="beam">
                         <a href="/BeamBench" class="tool-link" aria-label="Open BeamBench">
-                            <div class="tool-visual bench-visual"><img src="/BeamBench/Screenshot.webp" alt="BeamBench 3D optical workspace" class="tool-image"><span class="visual-index">01 / 09</span><span class="visual-caption">REAL-TIME 3D WORKSPACE</span></div>
+                            <div class="tool-visual bench-visual"><img src="/BeamBench/Screenshot.webp" alt="BeamBench 3D optical workspace" class="tool-image"><span class="visual-index">01 / 11</span><span class="visual-caption">REAL-TIME 3D WORKSPACE</span></div>
                             <div class="tool-content"><div class="tool-tags"><span>Beam optics</span><span class="status-beta">Beta</span></div><h3>BeamBench</h3><p>Build complete optical systems in a 3D sandbox. Place elements and inspect Gaussian beam propagation and polarization in real time.</p></div>
                         </a>
                         <div class="tool-meta" data-repo="visuphy/BeamBench"><span class="tool-author"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span></span><a class="tool-updated" href="https://github.com/visuphy/BeamBench/commits" target="_blank" rel="noopener"><i class="fa-regular fa-clock" aria-hidden="true"></i><time class="last-updated">Last updated: checking</time></a></div>
@@ -84,28 +84,36 @@
                         <a href="/Polarization" class="tool-link" aria-label="Open Polarization 3D"><div class="tool-visual polarization-visual"><img src="/Polarization/Screenshot.webp" alt="Three-dimensional polarization simulation" class="tool-image"><span class="visual-index">03</span></div><div class="tool-content"><div class="tool-tags"><span>Polarization</span><span>Jones calculus</span></div><h3>Polarization 3D</h3><p>See polarization states evolve through waveplates, polarizers, and analyzers.</p></div></a>
                         <div class="tool-meta" data-repo="visuphy/Polarization"><span class="tool-author"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span></span><a class="tool-updated" href="https://github.com/visuphy/Polarization/commits" target="_blank" rel="noopener"><i class="fa-regular fa-clock" aria-hidden="true"></i><time class="last-updated">Last updated: checking</time></a></div>
                     </article>
+                    <article class="tool-card" data-category="beam">
+                        <a href="/CavitySimulator/" class="tool-link" aria-label="Open Cavity Simulator"><div class="tool-visual cavity-visual"><img src="/CavitySimulator/Screenshot.webp" alt="Laser cavity simulator" class="tool-image"><span class="visual-index">04</span></div><div class="tool-content"><div class="tool-tags"><span>Beam optics</span><span>Resonators</span></div><h3>Cavity Simulator</h3><p>Design standing-wave laser cavities and see their stability, eigenmode, and beam size.</p></div></a>
+                        <div class="tool-meta" data-repo="visuphy/CavitySimulator"><span class="tool-author"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span></span><a class="tool-updated" href="https://github.com/visuphy/CavitySimulator/commits" target="_blank" rel="noopener"><i class="fa-regular fa-clock" aria-hidden="true"></i><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
                     <article class="tool-card" data-category="ultrafast">
-                        <a href="/LaserPulseSimulator" class="tool-link" aria-label="Open Laser Pulse Simulator"><div class="tool-visual pulse-visual"><img src="/LaserPulseSimulator/Screenshot.webp" alt="Laser pulse simulator" class="tool-image"><span class="visual-index">04</span></div><div class="tool-content"><div class="tool-tags"><span>Ultrafast</span><span>Time domain</span></div><h3>Laser Pulse Simulator</h3><p>Connect spectral components, phase, dispersion, and temporal pulse shape.</p></div></a>
+                        <a href="/LaserPulseSimulator" class="tool-link" aria-label="Open Laser Pulse Simulator"><div class="tool-visual pulse-visual"><img src="/LaserPulseSimulator/Screenshot.webp" alt="Laser pulse simulator" class="tool-image"><span class="visual-index">05</span></div><div class="tool-content"><div class="tool-tags"><span>Ultrafast</span><span>Time domain</span></div><h3>Laser Pulse Simulator</h3><p>Connect spectral components, phase, dispersion, and temporal pulse shape.</p></div></a>
                         <div class="tool-meta" data-repo="visuphy/LaserPulseSimulator"><span class="tool-author"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span></span><a class="tool-updated" href="https://github.com/visuphy/LaserPulseSimulator/commits" target="_blank" rel="noopener"><i class="fa-regular fa-clock" aria-hidden="true"></i><time class="last-updated">Last updated: checking</time></a></div>
                     </article>
                     <article class="tool-card" data-category="ultrafast">
-                        <a href="/PulseDispersionAnalyzer/" class="tool-link" aria-label="Open Pulse Dispersion Analyzer"><div class="tool-visual dispersion-visual"><img src="/PulseDispersionAnalyzer/static/Screenshot.webp" alt="Ultrafast pulse dispersion analyzer" class="tool-image"><span class="visual-index">05</span></div><div class="tool-content"><div class="tool-tags"><span>Ultrafast</span><span>Dispersion</span></div><h3>Pulse Dispersion Analyzer</h3><p>Calculate the temporal shape of a pulse from material dispersion coefficients.</p></div></a>
+                        <a href="/LaserPulseCalculator/" class="tool-link" aria-label="Open Laser Pulse Calculator"><div class="tool-visual calculator-visual"><img src="/LaserPulseCalculator/Screenshot.webp" alt="Laser pulse calculator" class="tool-image"><span class="visual-index">06</span></div><div class="tool-content"><div class="tool-tags"><span>Ultrafast</span><span>Calculator</span></div><h3>Laser Pulse Calculator</h3><p>Get pulse energy, peak power, intensity, and fluence from basic laser parameters.</p></div></a>
+                        <div class="tool-meta" data-repo="visuphy/LaserPulseCalculator"><span class="tool-author"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span></span><a class="tool-updated" href="https://github.com/visuphy/LaserPulseCalculator/commits" target="_blank" rel="noopener"><i class="fa-regular fa-clock" aria-hidden="true"></i><time class="last-updated">Last updated: checking</time></a></div>
+                    </article>
+                    <article class="tool-card" data-category="ultrafast">
+                        <a href="/PulseDispersionAnalyzer/" class="tool-link" aria-label="Open Pulse Dispersion Analyzer"><div class="tool-visual dispersion-visual"><img src="/PulseDispersionAnalyzer/static/Screenshot.webp" alt="Ultrafast pulse dispersion analyzer" class="tool-image"><span class="visual-index">07</span></div><div class="tool-content"><div class="tool-tags"><span>Ultrafast</span><span>Dispersion</span></div><h3>Pulse Dispersion Analyzer</h3><p>Calculate the temporal shape of a pulse from material dispersion coefficients.</p></div></a>
                         <div class="tool-meta" data-repo="visuphy/PulseDispersionAnalyzer"><span class="tool-author"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span></span><a class="tool-updated" href="https://github.com/visuphy/PulseDispersionAnalyzer/commits" target="_blank" rel="noopener"><i class="fa-regular fa-clock" aria-hidden="true"></i><time class="last-updated">Last updated: checking</time></a></div>
                     </article>
                     <article class="tool-card" data-category="ultrafast wave">
-                        <a href="/MultiPulseInterference/" class="tool-link" aria-label="Open Multi-Pulse Interference"><div class="tool-visual interference-visual"><img src="/MultiPulseInterference/static/Screenshot.webp" alt="Multi-pulse interference analyzer" class="tool-image"><span class="visual-index">06</span></div><div class="tool-content"><div class="tool-tags"><span>Ultrafast</span><span>Interference</span></div><h3>Multi-Pulse Interference</h3><p>Compare temporal and spectral interference between multiple laser pulses.</p></div></a>
+                        <a href="/MultiPulseInterference/" class="tool-link" aria-label="Open Multi-Pulse Interference"><div class="tool-visual interference-visual"><img src="/MultiPulseInterference/static/Screenshot.webp" alt="Multi-pulse interference analyzer" class="tool-image"><span class="visual-index">08</span></div><div class="tool-content"><div class="tool-tags"><span>Ultrafast</span><span>Interference</span></div><h3>Multi-Pulse Interference</h3><p>Compare temporal and spectral interference between multiple laser pulses.</p></div></a>
                         <div class="tool-meta" data-repo="visuphy/MultiPulseInterference"><span class="tool-author"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span></span><a class="tool-updated" href="https://github.com/visuphy/MultiPulseInterference/commits" target="_blank" rel="noopener"><i class="fa-regular fa-clock" aria-hidden="true"></i><time class="last-updated">Last updated: checking</time></a></div>
                     </article>
                     <article class="tool-card" data-category="nonlinear">
-                        <a href="/BIntegralFiberCalculator/" class="tool-link" aria-label="Open B-Integral Fiber Calculator"><div class="tool-visual fiber-visual"><img src="/BIntegralFiberCalculator/Screenshot.webp" alt="B-Integral fiber calculator" class="tool-image"><span class="visual-index">07</span></div><div class="tool-content"><div class="tool-tags"><span>Fiber optics</span><span>Nonlinear</span></div><h3>B-Integral Calculator</h3><p>Track cumulative nonlinear phase through a chain of custom fiber sections.</p></div></a>
+                        <a href="/BIntegralFiberCalculator/" class="tool-link" aria-label="Open B-Integral Fiber Calculator"><div class="tool-visual fiber-visual"><img src="/BIntegralFiberCalculator/Screenshot.webp" alt="B-Integral fiber calculator" class="tool-image"><span class="visual-index">09</span></div><div class="tool-content"><div class="tool-tags"><span>Fiber optics</span><span>Nonlinear</span></div><h3>B-Integral Calculator</h3><p>Track cumulative nonlinear phase through a chain of custom fiber sections.</p></div></a>
                         <div class="tool-meta" data-repo="visuphy/BIntegralFiberCalculator"><span class="tool-author"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span></span><a class="tool-updated" href="https://github.com/visuphy/BIntegralFiberCalculator/commits" target="_blank" rel="noopener"><i class="fa-regular fa-clock" aria-hidden="true"></i><time class="last-updated">Last updated: checking</time></a></div>
                     </article>
                     <article class="tool-card" data-category="wave">
-                        <a href="/DiffractionGrating/" class="tool-link" aria-label="Open Diffraction Grating Simulator"><div class="tool-visual diffraction-visual"><img src="/DiffractionGrating/Screenshot.webp" alt="Diffraction grating simulation" class="tool-image"><span class="visual-index">08</span></div><div class="tool-content"><div class="tool-tags"><span>Wave optics</span><span>Diffraction</span></div><h3>Diffraction Grating</h3><p>Visualize diffraction orders and see how wavelength and spacing shape the pattern.</p></div></a>
+                        <a href="/DiffractionGrating/" class="tool-link" aria-label="Open Diffraction Grating Simulator"><div class="tool-visual diffraction-visual"><img src="/DiffractionGrating/Screenshot.webp" alt="Diffraction grating simulation" class="tool-image"><span class="visual-index">10</span></div><div class="tool-content"><div class="tool-tags"><span>Wave optics</span><span>Diffraction</span></div><h3>Diffraction Grating</h3><p>Visualize diffraction orders and see how wavelength and spacing shape the pattern.</p></div></a>
                         <div class="tool-meta" data-repo="visuphy/DiffractionGrating"><span class="tool-author"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span></span><a class="tool-updated" href="https://github.com/visuphy/DiffractionGrating/commits" target="_blank" rel="noopener"><i class="fa-regular fa-clock" aria-hidden="true"></i><time class="last-updated">Last updated: checking</time></a></div>
                     </article>
                     <article class="tool-card" data-category="nonlinear ultrafast">
-                        <a href="/NLSEsolver/" class="tool-link" aria-label="Open NLSE Solver"><div class="tool-visual nlse-visual"><img src="/NLSEsolver/static/Screenshot.webp" alt="Nonlinear Schrödinger equation solver" class="tool-image"><span class="visual-index">09</span></div><div class="tool-content"><div class="tool-tags"><span>Nonlinear</span><span>GNLSE</span></div><h3>NLSE Solver</h3><p>Simulate ultrashort pulse propagation through nonlinear dispersive fibers.</p></div></a>
+                        <a href="/NLSEsolver/" class="tool-link" aria-label="Open NLSE Solver"><div class="tool-visual nlse-visual"><img src="/NLSEsolver/static/Screenshot.webp" alt="Nonlinear Schrödinger equation solver" class="tool-image"><span class="visual-index">11</span></div><div class="tool-content"><div class="tool-tags"><span>Nonlinear</span><span>GNLSE</span></div><h3>NLSE Solver</h3><p>Simulate ultrashort pulse propagation through nonlinear dispersive fibers.</p></div></a>
                         <div class="tool-meta" data-repo="visuphy/NLSEsolver"><span class="tool-author"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Author <a href="https://github.com/Hussein-Tofaili" target="_blank" rel="noopener">Hussein Tofaili</a></span></span><a class="tool-updated" href="https://github.com/visuphy/NLSEsolver/commits" target="_blank" rel="noopener"><i class="fa-regular fa-clock" aria-hidden="true"></i><time class="last-updated">Last updated: checking</time></a></div>
                     </article>
                 </div>
