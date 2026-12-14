@@ -1,0 +1,13 @@
+{
+  "visuphy/BeamBench": "2026-12-07T00:18:56Z",
+  "visuphy/Gaussianbeam": "2025-11-22T18:09:50Z",
+  "visuphy/Polarization": "2025-08-02T10:55:15Z",
+  "visuphy/CavitySimulator": "2026-12-09T00:41:33Z",
+  "visuphy/LaserPulseSimulator": "2026-12-13T21:52:04Z",
+  "visuphy/LaserPulseCalculator": "2026-12-09T00:23:51Z",
+  "visuphy/PulseDispersionAnalyzer": "2025-11-11T21:57:28Z",
+  "visuphy/MultiPulseInterference": "2025-11-11T22:01:06Z",
+  "visuphy/BIntegralFiberCalculator": "2025-11-20T11:19:12Z",
+  "visuphy/DiffractionGrating": "2025-08-31T17:24:21Z",
+  "visuphy/NLSEsolver": "2025-12-06T16:00:42Z"
+}

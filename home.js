@@ -71,32 +71,30 @@ document.addEventListener('DOMContentLoaded', () => {
         day: 'numeric'
     });
 
-    document.querySelectorAll('.tool-meta[data-repo]').forEach(async (meta) => {
-        const repo = meta.dataset.repo;
-        const updated = meta.querySelector('.last-updated');
-        if (!repo || !updated) return;
-
+    // Dates come from our own server, so visitors' browsers never contact GitHub.
+    // scripts/update_last_updated.py refreshes the file once a day.
+    const showUpdateDates = async () => {
+        let dates = {};
         try {
-            const response = await fetch(`https://api.github.com/repos/${repo}/commits?per_page=30`);
-            if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
-
-            const commits = await response.json();
-            if (!Array.isArray(commits) || commits.length === 0) {
-                throw new Error('No commits found');
-            }
-
-            const realCommit = commits.find((commit) =>
-                !commit.commit.message.includes('[skip-update]')
-            ) || commits[0];
-            const isoDate = realCommit.commit?.committer?.date || realCommit.commit?.author?.date;
-            if (!isoDate) throw new Error('No commit date found');
-
-            const date = new Date(isoDate);
-            updated.dateTime = isoDate;
-            updated.textContent = `Last updated: ${dateFormatter.format(date)}`;
+            const response = await fetch('/last-updated.json', { cache: 'no-cache' });
+            if (!response.ok) throw new Error(`Server returned ${response.status}`);
+            dates = await response.json();
         } catch (error) {
-            updated.textContent = 'Last updated: unavailable';
-            console.warn(`Could not load update date for ${repo}`, error);
+            console.warn('Could not load update dates', error);
         }
-    });
+
+        document.querySelectorAll('.tool-meta[data-repo]').forEach((meta) => {
+            const updated = meta.querySelector('.last-updated');
+            if (!updated) return;
+
+            const isoDate = dates[meta.dataset.repo];
+            if (!isoDate) {
+                updated.textContent = 'Last updated: unavailable';
+                return;
+            }
+            updated.dateTime = isoDate;
+            updated.textContent = `Last updated: ${dateFormatter.format(new Date(isoDate))}`;
+        });
+    };
+    showUpdateDates();
 });

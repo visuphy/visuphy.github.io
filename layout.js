@@ -51,10 +51,54 @@ function includeHTML(elementId, filePath, callback) {
 }
 
 
+/**
+ * Puts a "Show comments" button in place of each comment section.
+ * The giscus script waits inside <template class="comments-embed">, so nothing
+ * is requested from giscus.app or GitHub before the visitor clicks.
+ */
+function initializeComments() {
+    document.querySelectorAll('template.comments-embed').forEach((template) => {
+        const consent = document.createElement('div');
+        consent.className = 'comments-consent';
+        consent.innerHTML = `
+            <p>Comments are provided by giscus and stored on GitHub. If you show them, your browser connects to
+            giscus.app and GitHub, which receive your IP address and browser details.</p>
+            <button type="button">Show comments</button>
+            <p class="comments-error" role="alert"></p>`;
+        template.after(consent);
+
+        const button = consent.querySelector('button');
+        const error = consent.querySelector('.comments-error');
+
+        const showComments = () => {
+            button.disabled = true;
+            button.textContent = 'Loading comments…';
+            error.textContent = '';
+
+            const script = document.importNode(template.content, true).querySelector('script');
+            script.addEventListener('load', () => consent.remove());
+            script.addEventListener('error', () => {
+                script.remove();
+                button.disabled = false;
+                button.textContent = 'Show comments';
+                error.textContent = 'The comments could not be loaded. Please try again.';
+            });
+            template.after(script);
+        };
+        button.addEventListener('click', showComments);
+
+        // Signing in to comment leads back here with ?giscus=…, so finish what the visitor started.
+        if (new URLSearchParams(location.search).has('giscus')) showComments();
+    });
+}
+
+
 // Main execution block that runs after the initial page is loaded
 const sharedMarkupVersion = '20260826-3';
 
 document.addEventListener('DOMContentLoaded', () => {
+    initializeComments();
+
     // Load the header, and THEN initialize the mobile menu using the callback
     includeHTML('header-placeholder', `/header.html?v=${sharedMarkupVersion}`, () => {
         initializeMobileMenu();

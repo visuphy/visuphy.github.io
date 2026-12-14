@@ -5,3 +5,13 @@
 .footer-support { align-self:start; padding:24px; border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.025); }.footer-support p { margin:0 0 18px; color:#a6b4b9; font-size:14px; line-height:1.6; }.footer-support .coffee-button { display:flex; align-items:center; gap:10px; padding:14px 15px; border:0; background:#ffdd00; color:#171717; text-decoration:none; font:700 14px 'Manrope',system-ui,sans-serif; letter-spacing:0; text-transform:none; transition:transform .2s,background .2s; }.footer-support .coffee-button:hover { transform:translateY(-2px); background:#ffe43b; }.coffee-button .coffee-icon { flex:0 0 auto; width:22px; height:22px; }.coffee-button b { margin-left:auto; font-size:16px; }
 .footer-bottom { width:min(1240px,calc(100% - 48px)); margin-inline:auto; display:flex; justify-content:space-between; padding:22px 0 30px; border-top:1px solid rgba(255,255,255,.1); color:#7e9097; font:400 11px 'DM Mono',monospace; letter-spacing:.045em; text-transform:uppercase; }
 @media(max-width:850px){.footer-container{grid-template-columns:1fr 1fr;gap:50px}.footer-support{grid-column:1/-1}}@media(max-width:600px){.site-footer{padding-top:55px}.footer-container{width:calc(100% - 30px);grid-template-columns:1fr;gap:40px;padding-bottom:45px}.footer-wordmark .brand-logo{width:96px;height:96px}.footer-wordmark .brand-name{font-size:27px}.footer-support{grid-column:auto}.footer-bottom{width:calc(100% - 30px);gap:12px;flex-direction:column}}
+
+/* "Show comments" button on the intro pages; built in layout.js */
+.comments-consent { max-width:560px; margin:24px auto; padding:24px; border:1px solid #d5dbe0; border-radius:8px; background:#f8f9fa; color:#3d4a54; text-align:center; font-size:15px; line-height:1.6; }
+.comments-consent p { margin:0 0 16px; }
+.comments-consent button { padding:12px 22px; border:0; border-radius:6px; background:#061821; color:white; font:inherit; font-weight:600; cursor:pointer; transition:background .2s; }
+.comments-consent button:hover { background:#12384b; }
+.comments-consent button:focus-visible { outline:3px solid #4b9fc4; outline-offset:2px; }
+.comments-consent button:disabled { background:#5a6a74; cursor:default; }
+.comments-consent .comments-error { margin:12px 0 0; color:#a3261d; }
+.comments-consent .comments-error:empty { display:none; }
