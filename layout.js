@@ -62,7 +62,8 @@ function initializeComments() {
         consent.className = 'comments-consent';
         consent.innerHTML = `
             <p>Comments are provided by giscus and stored on GitHub. If you show them, your browser connects to
-            giscus.app and GitHub, which receive your IP address and browser details.</p>
+            giscus.app and GitHub, which receive your IP address and browser details.
+            See the <a href="/datenschutz.html#english">privacy policy</a>.</p>
             <button type="button">Show comments</button>
             <p class="comments-error" role="alert"></p>`;
         template.after(consent);
